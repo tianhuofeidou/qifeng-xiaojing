@@ -2038,7 +2038,7 @@ function renderSettings() {
         </div>
 
         ${state.settingsNotice ? `<div class="toast"><span>${escapeHtml(state.settingsNotice)}</span><button data-action="dismiss">×</button></div>` : ""}
-        <div class="about-foot">棋逢小鲸 v2.0.1 · C++20 纯算法引擎 · MIT 开源</div>
+        <div class="about-foot">棋逢小鲸 v2.0.1 · C++20 纯算法引擎 · MIT + NO CLAUDE (MITNC-1.0)</div>
       </div>
     </div>
   `;

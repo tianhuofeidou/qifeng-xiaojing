@@ -13,7 +13,7 @@
 ![Desktop](https://img.shields.io/badge/Desktop-Tauri%20v2-24C8DB?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-Kotlin%20%2B%20C%2B%2B%20JNI-3DDC84?style=flat-square)
 ![Rule](https://img.shields.io/badge/Rule-15%C3%9715%20%E6%97%A0%E7%A6%81%E6%89%8B-D5B378?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square)](LICENSE)
 
 [前往 Releases](https://github.com/tianhuofeidou/qifeng-xiaojing/releases) · [核心亮点](#核心亮点) · [小鲸互动桌宠](#小鲸互动桌宠) · [下载与上手](#下载与上手) · [从源码构建](#从源码构建)
 
@@ -183,6 +183,10 @@ cd android
 
 ---
 
-## 开源协议
+## 许可证
 
-本项目采用 [MIT License](LICENSE) 开源协议。Copyright © 2026 `tianhuofeidou`。
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。Copyright © 2026 `tianhuofeidou`。
+
+这是一份[源码可用许可证](https://github.com/the-shop/mitnc)。除许可证第 2 条列出的 Anthropic 及其他受排除方外，使用者可以按条款使用、修改、分发和销售本项目。再分发和衍生作品须保留版权声明、许可声明及排除条款。具体范围以 [LICENSE](LICENSE) 为准。
+
+历史版本请查阅对应标签中的许可证。第三方组件沿用各自的许可证。

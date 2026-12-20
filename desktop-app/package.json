@@ -1,6 +1,7 @@
 {
   "name": "qifeng-xiaojing-desktop",
   "private": true,
+  "license": "SEE LICENSE IN ../LICENSE",
   "version": "2.1.0",
   "type": "module",
   "scripts": {

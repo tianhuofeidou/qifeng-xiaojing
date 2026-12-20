@@ -4,6 +4,7 @@ version = "2.1.0"
 description = "棋逢小鲸五子棋桌面应用"
 authors = ["棋逢小鲸"]
 edition = "2021"
+license-file = "../../LICENSE"
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
